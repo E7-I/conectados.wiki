@@ -18,6 +18,11 @@ Registra un nuevo usuario en el sistema. El tipo de cuenta se determina mediante
 | `email`        | string   | Correo electrónico único                                                  | No       |
 | `password`     | string   | Contraseña del usuario (será hasheada antes de guardar)                   | No       |
 
+* _`username` debe tener entre 3 y 30 caracteres_
+* _`name` debe tener entre 1 y 50 caracteres_
+* _`email` debe ser un correo electrónico válido_
+* _`password` debe tener entre 6 y 20 caracteres, el `username` no debe estar contenido de contraseña_
+
 ### Ejemplo de solicitud
 
 ```json
