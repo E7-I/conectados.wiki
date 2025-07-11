@@ -208,7 +208,7 @@ export default ServiceCard
 
 ---
 
-## 📄 Páginas (Pages)
+## 📄 Páginas
 
 ### Home.tsx
 
